@@ -1031,6 +1031,36 @@ export const services: ServiceDef[] = [
     ],
   },
 
+  // ── Almighty 3D ─────────────────────────────────────────────────────
+  {
+    id: "almighty-3d",
+    name: "Almighty 3D",
+    url: "https://almighty.you",
+    serviceUrl: "https://almighty.you",
+    description:
+      "Generate a textured PBR 3D model (binary glTF .glb) from a text prompt or a reference image URL, ready for Unity, Unreal Engine 5, Godot 4, three.js, Babylon.js and Blender. Pay per model, no account; poll the free status URL for the download link.",
+    categories: ["ai", "media"],
+    integration: "first-party",
+    tags: ["3d", "text-to-3d", "image-to-3d", "glb", "gltf", "game-assets", "gamedev"],
+    docs: {
+      homepage: "https://almighty.you/mcp",
+      llmsTxt: "https://almighty.you/llms.txt",
+      apiReference: "https://almighty.you/openapi.json",
+    },
+    provider: { name: "Almighty", url: "https://almighty.you" },
+    realm: "almighty.you",
+    intent: "charge",
+    payments: [TEMPO_PAYMENT],
+    endpoints: [
+      {
+        route: "POST /api/v1/generate-3d",
+        desc: "Generate one textured PBR 3D model (GLB) from `prompt` or `image_url`; returns job_id and a free status_url",
+        amount: "1000000",
+        unitType: "request",
+      },
+    ],
+  },
+
   // ── Livecheck ───────────────────────────────────────────────────────
   {
     id: "livecheck",
