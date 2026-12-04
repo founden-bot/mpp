@@ -1039,9 +1039,11 @@ export const services: ServiceDef[] = [
     serviceUrl: "https://almighty.you",
     description:
       "Generate a textured PBR 3D model (binary glTF .glb) from a text prompt or a reference image URL, ready for Unity, Unreal Engine 5, Godot 4, three.js, Babylon.js and Blender. Pay per model, no account; poll the free status URL for the download link.",
+    icon: "https://almighty.you/brand/icon.svg",
     categories: ["ai", "media"],
     integration: "first-party",
     tags: ["3d", "text-to-3d", "image-to-3d", "glb", "gltf", "game-assets", "gamedev"],
+    status: "active",
     docs: {
       homepage: "https://almighty.you/mcp",
       llmsTxt: "https://almighty.you/llms.txt",
