@@ -11531,6 +11531,48 @@ export const services: ServiceDef[] = [
       },
     ],
   },
+
+  // ── BestEOR.co ───────────────────────────────────────────────────────
+  {
+    id: "besteor",
+    name: "BestEOR.co",
+    owners: [{ id: 337962266, login: "founden-bot" }],
+    url: "https://besteor.co",
+    serviceUrl: "https://besteor.co",
+    description:
+      "Primary-source-cited 2027 global hiring cost, statutory employer payroll tax, Employer of Record (EOR) fee, 3-year entity break-even, and contractor misclassification audit API across 139 countries and 160+ EOR providers.",
+    categories: ["data"],
+    integration: "first-party",
+    tags: [
+      "eor",
+      "payroll",
+      "hr",
+      "compliance",
+      "employer-taxes",
+      "global-hiring",
+    ],
+    status: "active",
+    docs: {
+      homepage: "https://besteor.co",
+      llmsTxt: "https://besteor.co/llms.txt",
+      apiReference: "https://besteor.co/openapi.json",
+    },
+    provider: { name: "BestEOR.co", url: "https://besteor.co" },
+    realm: "besteor.co",
+    intent: "charge",
+    payments: [TEMPO_PAYMENT],
+    endpoints: [
+      {
+        healthCheck: {
+          path: "/api/v1/eor-audit?country=germany&salary=100000&people=2",
+        },
+        route: "GET /api/v1/eor-audit",
+        desc: "Complete 2027 country hiring cost, ranked EOR quotes, 3-year entity-vs-EOR break-even, and statutory contractor misclassification back-liability audit.",
+        amount: "50000",
+        unitType: "request",
+      },
+    ],
+  },
 ];
 
 export {
